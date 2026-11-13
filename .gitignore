@@ -57,3 +57,6 @@ data/processed/**/*.json
 # Preserve directory structure
 !data/interim/**/.keep
 !data/processed/**/.keep
+# Week 10：模型與向量檔不上傳
+models/
+data/embeddings/
