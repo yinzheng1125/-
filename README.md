@@ -63,3 +63,16 @@
 - [X] `AI_USAGE.md` 已新增 **Week 10** 段落：今天哪些地方問了 AI、AI 的回答哪裡正確或錯誤、你如何查證
 - [X] `README.md` 已更新：新增 **Week 10** 的說明（本週完成的內容、新增的檔案）
 - [X] commit & push，並**打開 GitHub 網頁確認**檔案已經上傳 
+
+### Week 12 re-chunking and vector index
+
+- [X] 所有 `✅` 檢查都通過，notebook **保留輸出**並存檔
+- [X] 反思 3 題已作答
+- [X] `week12_retrieval_eval.json` 已產生
+- [X] `src/rechunk_v2.py` 在專案裡
+- [X] `.gitignore` 已更新（第 0 節自動完成；`git status` 中**不應該**出現 `data/processed_v2/`）
+- [X] `README.md` 已新增 **Week 12** 任務清單與 hit@k 表格
+- [X] `AI_USAGE.md` 已新增 **Week 12** 段落
+- [X] commit & push，並**打開 GitHub 網頁確認**
+
+
