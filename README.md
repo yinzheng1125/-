@@ -75,4 +75,9 @@
 - [X] `AI_USAGE.md` 已新增 **Week 12** 段落
 - [X] commit & push，並**打開 GitHub 網頁確認**
 
-
+### Week 13 API
+- [X] 所有 ✅ 都出現，notebook **保留輸出**並存檔
+- [X] 反思已作答
+- [X] `AI_USAGE.md` 新增 **Week 13** 段落
+- [X] `git status`：**不應該出現 `.env`**
+- [X] commit & push，並打開 GitHub 網頁確認
